@@ -1,0 +1,182 @@
+/* 1. EXPLORE CATEGORIES (Circular Row) */
+.categories { padding: 60px 0; text-align: center; background: #fff; }
+.circle-grid { 
+    display: flex !important; 
+    justify-content: center; 
+    gap: 40px; 
+    margin-top: 30px;
+    flex-wrap: wrap; 
+}
+header {
+    padding: 0 40px; /* Space on the sides */
+    display: flex;
+    justify-content: space-between; /* This pushes Logo left and Close right */
+    align-items: center;
+    height: 80px; /* Fixed height for consistency */
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    text-align:center;
+    background: white;
+    z-index: 1000;
+    width: 100%; /* Ensures it spans the whole screen */
+}
+.gallery-header{
+    text-align:center;
+    padding:10px;
+}
+.header-content{
+    text-align:center;
+    padding:10px;
+}
+.logo { 
+    font-size: 18px; 
+    font-weight: bold; 
+    letter-spacing: 4px; 
+    text-transform: uppercase; 
+}
+
+.btn-close, .back-home { 
+    text-decoration: none; 
+    color: #999; 
+    font-size: 18px; 
+    font-family: sans-serif; /* For a clean ✕ look */
+    transition: color 0.3s;
+}
+
+.btn-close:hover, .back-home:hover {
+    color: #111;
+}
+.circle-item { text-decoration: none; color: #111; display: flex; flex-direction: column; align-items: center; }
+.circle-item img { 
+    width: 150px; height: 150px; 
+    border-radius: 50% !important; 
+    object-fit: cover; 
+    border: 1px solid #ddd;
+    transition: 0.4s;
+}
+.circle-item img:hover { transform: scale(1.1); }
+
+/* 2. FEATURED COLLECTIONS (The 3-Part Mosaic) */
+.featured-section { max-width: 1200px; margin: 80px auto; padding: 0 20px; }
+.featured-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr; /* Large | Stack | Tall */
+    grid-template-rows: 500px; 
+    gap: 20px;
+}
+.featured-grid a { display: block; position: relative; height: 100%; overflow: hidden; }
+.featured-grid img { width: 100%; height: 100%; object-fit: cover; transition: 0.8s; }
+.feat-stack { display: flex; flex-direction: column; gap: 20px; }
+.feat-small { flex: 1; overflow: hidden; position: relative; }
+.featured-grid a:hover img { transform: scale(1.05); }
+
+/* 3. ART GALLERY GRID (The 20 Paintings / Ganesh Art) */
+.art-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 40px 25px; 
+    margin-top: 50px;
+}
+.art-card { background: transparent; transition: 0.4s; }
+.img-wrapper { 
+    width: 100%; 
+    aspect-ratio: 4 / 5; 
+    overflow: hidden; 
+    background: #f8f8f8; 
+    border: 1px solid #eee; 
+}
+.img-wrapper img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s; }
+.art-card:hover img { transform: scale(1.1); }
+.details { padding-top: 15px; text-align: center; }
+.details h3 { font-size: 14px; text-transform: uppercase; margin: 0; }
+.price { display: block; font-weight: bold; margin-top: 5px; color: #000; }
+
+/* SHARED TITLE STYLING */
+.section-title { text-align: center; margin-bottom: 40px; }
+.section-title span { font-size: 24px; letter-spacing: 3px; text-transform: uppercase; font-weight: bold; padding: 0 15px; }
+.section-title hr { display: inline-block; width: 60px; border-top: 1px solid #ccc; vertical-align: middle; }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .featured-grid { grid-template-columns: 1fr; grid-template-rows: auto; }
+    .feat-large, .feat-stack, .feat-tall { height: 350px; }
+    .art-grid { grid-template-columns: repeat(2, 1fr); }
+}
+/* THE GRID (Paintings & Ganesh) */
+.art-grid {
+    display: grid;
+    /* Forces 4 columns on large screens */
+    grid-template-columns: repeat(4, 1fr); 
+    /* High gap to prevent text from overlapping below */
+    gap: 50px 25px; 
+    margin-top: 50px;
+    width: 100%;
+}
+
+/* Luxury Card Alignment */
+.art-card {
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+}
+
+/* THE FIX: Forces every image box to be the exact same height */
+.image-box, .img-wrapper {
+    width: 100%;
+    aspect-ratio: 4 / 5; /* This keeps them in a professional portrait ratio */
+    overflow: hidden;
+    background: #f8f8f8;
+    border: 1px solid #eee;
+}
+
+/* THE FIX: Ensures the actual image fills the box without stretching */
+.image-box img, .img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: transform 0.6s ease;
+}
+
+.art-card:hover img {
+    transform: scale(1.08);
+}
+
+/* Text Meta/Details Styling */
+.art-meta, .details {
+    padding-top: 15px;
+    text-align: center;
+}
+
+.art-meta h3, .details h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin: 0;
+    color: #111;
+}
+
+.art-meta p, .details p {
+    font-style: italic;
+    font-size: 13px;
+    color: #666;
+    margin: 5px 0;
+}
+
+.price {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    color: #000;
+}
+
+/* RESPONSIVE: Fixes order on smaller screens */
+@media (max-width: 1024px) {
+    .art-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+    .art-grid { grid-template-columns: repeat(2, 1fr); gap: 30px 15px; }
+}
+@media (max-width: 480px) {
+    .art-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Hub | Gallery</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="navbar-container">
+        <div class="logo">Art Hub</div>
+        <div class="nav-row">
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#artCarousel">Home</a></li>
+                    <li class="dropdown">
+                        <a href="javascript:void(0)" class="dropbtn">Gallery ▾</a>
+                        <div class="dropdown-content">
+                            <a href="#explore-categories">Our Categories</a>
+                            <a href="#featured-collections">Featured Collections</a>
+                            <a href="#winter-time">Winter Time</a>
+                            <a href="#curated-sections">Curated Collections</a>
+                        </div>
+                    </li>
+                    <li><a href="artists.html" target="_blank">Artists</a></li>
+                    <li><a href="#footer-contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" placeholder="Search art...">
+            </div>
+        </div>
+    </div>
+</header>
+
+<div id="artCarousel" class="carousel slide" data-ride="carousel" data-interval="3000">
+    <div class="carousel-inner">
+        <div class="carousel-item active"><img src="img1.jpeg" class="d-block w-100"></div>
+        <div class="carousel-item"><img src="https://media-wallmantra.com/product/other/wallmantra-beautiful-colorful-eyes-modern-art-canvas-printed-painting-canvas-print-roll-2F2B-large.webp" class="d-block w-100"></div>
+        <div class="carousel-item">
+            <img src="https://houseart.uk/cdn/shop/files/butterfly-in-oil-painting-style-paint-by-numbers.jpg?v=1739349618" class="d-block w-100" alt="Masterpiece 3">
+        </div> 
+    </div>
+</div>
+
+<section id="explore-categories" class="categories">
+    <h2 class="text-center">Explore Categories</h2>
+    <div class="circle-grid">
+        <a href="paintings.html" target="_blank" class="circle-item"><img src="p1.jpg"><span>Paintings</span></a>
+        <a href="drawings.html" target="_blank" class="circle-item"><img src="p2.jpg"><span>Drawings</span></a>
+        <a href="sculptures.html" target="_blank" class="circle-item"><img src="p3.jpg"><span>Sculptures</span></a>
+        <a href="traditional.html" target="_blank" class="circle-item"><img src="p4.jpg"><span>Traditional Arts</span></a>
+    </div>
+</section>
+
+<section id="featured-collections" class="featured-section">
+    <div class="section-title">
+        <h1><span>Featured Collections</span></h1>
+        <p>Our most celebrated original art series</p>
+    </div>
+    <div class="featured-grid">
+        <div class="feat-large">
+            <a href="abstract.html" target="_blank">
+                <img src="https://m.media-amazon.com/images/I/71uYQODSjbL._AC_UF894,1000_QL80_.jpg">
+                <div class="label">Abstract Art Series</div>
+            </a>
+        </div>
+        <div class="feat-stack">
+            <div class="feat-small">
+                <a href="ganesh.html" target="_blank">
+                    <img src="https://i.etsystatic.com/25197804/r/il/f2ee82/3461503998/il_570xN.3461503998_ac64.jpg">
+                    <div class="label">Ganesh Art</div>
+                </a>
+            </div>
+            <div class="feat-small">
+                <a href="animal.html" target="_blank">
+                    <img src="https://m.media-amazon.com/images/I/91cV6bKw9rL._AC_UF894,1000_QL80_.jpg">
+                    <div class="label">Animal Art</div>
+                </a>
+            </div>
+        </div>
+        <div class="feat-tall">
+            <a href="lakshmi.html" target="_blank">
+                <img src="https://www.memeraki.com/cdn/shop/products/Maa-Lakshmi-Tanjore-Painting-by-Sanjay-Tandekar-2_800x.jpg?v=1726335665">
+                <div class="label">Goddess Lakshmi</div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="trending-section">
+    <div class="section-title">
+        <hr> <span>Trending Artists</span> <hr>
+        <p>Top views this week</p>
+    </div>
+    <div class="artist-grid">
+        <div class="artist-card">
+            <div class="artist-img-container"><img src="https://www.shutterstock.com/image-photo/creative-business-man-portrait-arms-600nw-2535460091.jpg"></div>
+            <h3>Kanchan Mahante</h3>
+            <p>Figurative Artist</p>
+            <div class="artist-popup"><h4>About Kanchan</h4><p>Expert in large-scale figurative works with textured finishes.</p></div>
+        </div>
+        <div class="artist-card">
+            <div class="artist-img-container"><img src="https://pyxis.nymag.com/v1/imgs/2cb/2e1/47a72da70b3f7a301273b06cac9ea615c8-06-bob-ross-painting.rsquare.w400.jpg"></div>
+            <h3>Amol Khade</h3>
+            <p>Contemporary Artist</p>
+            <div class="artist-popup"><h4>About Amol</h4><p>Specializes in contemporary interpretations of traditional themes.</p></div>
+        </div>
+        <div class="artist-card">
+            <div class="artist-img-container"><img src="https://t3.ftcdn.net/jpg/01/79/46/68/360_F_179466839_nARiMdo6ocQWnw6X5YyecerwSYnAVb88.jpg"></div>
+            <h3>Minal Parkhi</h3>
+            <p>Abstract Specialist</p>
+            <div class="artist-popup"><h4>About Minal</h4><p>Known for minimalist color field paintings on raw canvas.</p></div>
+        </div>
+        <div class="artist-card">
+            <div class="artist-img-container"><img src="https://img.freepik.com/free-photo/male-artist-painting-studio-with-watercolors_23-2149908452.jpg?semt=ais_hybrid&w=740&q=80"></div>
+            <h3>Sandesh Khule</h3>
+            <p>Modern Abstract</p>
+            <div class="artist-popup"><h4>About Sandesh</h4><p>A leading voice in textured abstract geometry.</p></div>
+        </div>
+    </div>
+</section>
+
+
+<section id="winter-time" class="winter-carousel-section">
+    <div class="winter-header">
+      <h2>Winter Time: Flora & Fauna</h2>
+      <div class="carousel-nav">
+        <button class="nav-btn" onclick="document.querySelector('.winter-track').scrollBy({left: -400, behavior: 'smooth'})">❮</button>
+        <button class="nav-btn" onclick="document.querySelector('.winter-track').scrollBy({left: 400, behavior: 'smooth'})">❯</button>
+      </div>
+    </div>
+    <div class="winter-track">
+      <div class="winter-item"><img src="f1.jpg"></div>
+      <div class="winter-item"><img src="f2.jpg"></div>
+      <div class="winter-item"><img src="f3.jpg"></div>
+      <div class="winter-item"><img src="f4.jpg"></div>
+      <div class="winter-item"><img src="f5.jpg"></div>
+      <div class="winter-item"><img src="f6.jpg"></div>
+      <div class="winter-item"><img src="f7.jpg"></div>
+      <div class="winter-item"><img src="f8.jpg"></div>
+      <div class="winter-item"><img src="f9.jpg"></div>
+      <div class="winter-item"><img src="f10.jpg"></div>
+      <div class="winter-track-end"></div>
+    </div>
+</section>
+
+<section id="curated-sections" class="curated-section">
+    <div class="curated-nav-header">
+        <h2>Curated Collections</h2>
+        <div class="curated-links">
+            <a href="#set-drawings">Drawings</a>
+            <a href="#set-sculpt">Sculptures</a>
+            <a href="#set-trad">Traditional</a>
+            <a href="#set-paintings" class="highlight-right">Paintings</a>
+        </div>
+    </div>
+    <div class="curated-container">
+        
+        <div class="curated-grid active-set" id="set-paintings">
+            <div class="curated-item"><img src="https://cdn.shopify.com/s/files/1/0632/2526/6422/files/1_21ea779c-d26e-4c36-9fe1-01377cd1091d.jpg?v=1766534760"></div>
+            <div class="curated-item"><img src="https://diybaazar.com/publicuploads/seller/products/colourful-parrot-coloured-pencil-drawing-30x42-cm-1-2_1745128551.jpg"></div>
+            <div class="curated-item"><img src="https://thumbs.dreamstime.com/b/autumn-forest-path-impasto-oil-painting-colorful-red-yellow-orange-trees-textured-palette-knife-artwork-seasonal-wall-decor-404242009.jpg"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmgi5JF7OPI7mddcOe-9WLyBeet2He2y0R-w&s"></div>
+            <div class="curated-item"><img src="https://m.media-amazon.com/images/I/81sGmEYnUUL.jpg"></div>
+            <div class="curated-item"><img src="https://webneel.com/daily/sites/default/files/images/daily/12-2012/11-colorfull-painting.jpg"></div>
+            <div class="curated-item"><img src="https://www.tallengestore.com/cdn/shop/products/Colorful_20Abstract_20Artwork_952b616f-5af3-4b37-9f92-188d915f2fba.jpg?v=1485510306"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlequQkgpeMnaL2rWJnlZmxaiQ_hM06DIMRg&s"></div>
+        </div>
+
+        <div class="curated-grid" id="set-drawings">
+             <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9-sFq1Kpmy6o6DechgOx-9MuN8-F5gnM_dg&s"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr4T9PwXBb3Lro81lPcVXno3TLSaL0sKHlgQ&s"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMWCkSw2khxBDvUPVF0vfVekHPMi5l4Sye8A&s"></div>
+            <div class="curated-item"><img src="https://5.imimg.com/data5/SELLER/Default/2024/5/417597080/WI/DO/NT/19210721/drawing-charcoals-500x500.jpeg"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH7QcHof0Ojdm9PFuPqeb6mxgAd5Tk-D4FQw&s"></div>
+            <div class="curated-item"><img src="https://5.imimg.com/data5/OV/NO/MY-35033882/pencil-sketch-500x500.jpg"></div>
+            <div class="curated-item"><img src="https://images.saatchiart.com/saatchi/662799/art/1981352/1099356-HSC00001-7.jpg"></div>
+            <div class="curated-item"><img src="https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L2pvYjY4NS0wOC1wLnBuZw.png"></div>
+
+        </div>
+
+        <div class="curated-grid" id="set-sculpt">
+             <div class="curated-item"><img src="https://cdn.exoticindia.com/images/products/thumbnails/600x450/sculptures/zep607.jpg"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmkMLL5GZKHzbgTg7QQ49CWe5W3OHXdsp8Vg&s"></div>
+            <div class="curated-item"><img src="https://cdn.exoticindia.com/images/products/thumbnails/600x450/sculptures-2018/zep553.jpg"></div>
+            <div class="curated-item"><img src="https://assets.content.technologyadvice.com/634541367898966789_24bf5dc50f.webp"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfw3A1TSjpTp3VUwxz-bJQzTnpsjWau_87eg&s"></div>
+            <div class="curated-item"><img src="https://m.media-amazon.com/images/I/81q2y2EkapL._AC_UF894,1000_QL80_.jpg"></div>
+            <div class="curated-item"><img src="https://cdn.thestonestudio.in/wp-content/uploads/2024/02/Modern-art-marble-stone-statue-jpg.webp"></div>
+            <div class="curated-item"><img src="https://indianartideas.in/images/blog/Ashoka%20Pillar%20Art.jpg"></div>
+        </div>
+
+        <div class="curated-grid" id="set-trad">
+            <div class="curated-item"><img src="https://i.pinimg.com/1200x/48/b2/81/48b28125899c1e45c876fc425e7fada4.jpg"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVhwBHVuLDbWxfKJOhxG2Ec3Z9Zs4dyOPBzw&s"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5eLst_YBHqhfR7x_T02HbS_Asxr2_bnpEEA&s"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzl2RinuYka73ePBkAEuAAwsjIui9ASulaKg&s"></div>
+            <div class="curated-item"><img src="https://i.pinimg.com/736x/17/65/5b/17655b86abe8c0f04c8bbd2d7271748e.jpg"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc0GN-36y-2-GyEUR4Jq5RUwi8GCkFWZB4xQ&s"></div>
+            <div class="curated-item"><img src="https://m.media-amazon.com/images/I/A1un3BlkI0L._AC_UF350,350_QL80_.jpg"></div>
+            <div class="curated-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMzrg7xpgyEC0yf4f-JXwNkPNNiBXMJjqPjw&s"></div>
+        </div>
+    </div>
+</section>
+    
+     
+<footer class="main-footer" id="footer-contact">
+    <div class="footer-container">
+        <div class="footer-brand"><div class="logo">Art Hub</div></div>
+        <div class="footer-links">
+            <div class="link-col">
+                <a href="#">HOME</a>
+                <a href="#">ARTWORK</a>
+                <a href="#">ARTISTS</a>
+                <a href="#">ABOUT</a>
+                <a href="#footer-contact">Contact</a>
+            </div>
+            <div class="link-col">
+                <strong>LEGAL</strong>
+                <a href="#">TERMS</a>
+                <a href="#">PRIVACY</a>
+                <a href="#">SHIPPING</a>
+                <a href="#">SITEMAP</a>
+            </div>
+        </div>
+        <div class="footer-contact">
+            <strong>CONTACT</strong>
+            <p>EMAIL: contact@arthub.com</p>
+            <p>CALL: +91 99999 88888</p>
+            <p>VISIT: Jubilee Hills, Hyderabad, India</p>
+        </div>
+        <div class="footer-subscribe">
+            <strong>STAY UPDATED</strong>
+            <div class="sub-box">
+                <input type="email" placeholder="EMAIL ADDRESS">
+                <button>SIGN UP</button>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2026 The Art Hub | Developed by K.Shreeneeka
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

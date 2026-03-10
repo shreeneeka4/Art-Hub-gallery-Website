@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Artists | Art Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #c5a059;
+            --navy: #2c366a;
+            --bg: #f4f7f9;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg); font-family: 'Poppins', sans-serif; color: #333; }
+
+        /* CLEAN TOP HEADER */
+        .hero-mini {
+            height: 180px;
+            background: var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            border-bottom: 4px solid var(--gold);
+        }
+
+        .hero-mini h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            letter-spacing: 10px;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto; /* Fixed spacing so first card isn't hidden */
+            padding: 0 20px;
+        }
+
+        /* COMPACT ARTIST CARD */
+        .artist-card {
+            display: flex;
+            background: white;
+            margin-bottom: 20px;
+            height: 200px; /* Slimmer height */
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: 0.3s ease;
+        }
+
+        .artist-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(44, 54, 106, 0.1);
+        }
+
+        /* LEFT SIDE IMAGE */
+        .img-box {
+            width: 200px;
+            flex-shrink: 0;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* RIGHT SIDE BIO */
+        .bio-box {
+            padding: 20px 30px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .tag {
+            font-size: 10px;
+            text-transform: uppercase;
+            color: var(--gold);
+            font-weight: 700;
+            letter-spacing: 1.5px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--navy);
+            margin: 2px 0 8px 0;
+        }
+
+        .bio-text {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .view-btn {
+            align-self: flex-start;
+            padding: 6px 18px;
+            background: var(--navy);
+            color: white;
+            text-decoration: none;
+            font-size: 11px;
+            font-weight: 600;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .view-btn:hover {
+            background: var(--gold);
+        }
+
+        @media (max-width: 700px) {
+            .artist-card { flex-direction: column; height: auto; }
+            .img-box { width: 100%; height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero-mini">
+    <h1>Artists</h1>
+</div>
+
+<div class="container">
+    <div class="artist-card">
+        <div class="img-box"><img src="https://www.shutterstock.com/image-photo/creative-business-man-portrait-arms-600nw-2535460091.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Abstract • Oil</span>
+            <h2>Kanchan Mahante</h2>
+            <p class="bio-text">Master of texture and emotional depth. Explores the silent narratives of life through heavy impasto and light.</p>
+            <a href="kanchan.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://pyxis.nymag.com/v1/imgs/2cb/2e1/47a72da70b3f7a301273b06cac9ea615c8-06-bob-ross-painting.rsquare.w400.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Landscape • Watercolor</span>
+            <h2>Amol Khade</h2>
+            <p class="bio-text">Capturing the serene beauty of the Indian countryside with atmospheric watercolors and soothing palettes.</p>
+            <a href="amol.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://t3.ftcdn.net/jpg/01/79/46/68/360_F_179466839_nARiMdo6ocQWnw6X5YyecerwSYnAVb88.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Minimalism • Acrylic</span>
+            <h2>Minal Parkhi</h2>
+            <p class="bio-text">Focuses on the rhythm of single brushstrokes and the raw power of negative space in large-scale works.</p>
+            <a href="minal.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/male-artist-painting-studio-with-watercolors_23-2149908452.jpg?w=740"></div>
+        <div class="bio-box">
+            <span class="tag">Geometric • Modern</span>
+            <h2>Sandesh Khule</h2>
+            <p class="bio-text">Bridges architecture and fine art using symmetry and bold primary colors to challenge perception.</p>
+            <a href="sandesh.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/portrait-mature-man-working-workshop_23-2148817006.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Sculpture • Bronze</span>
+            <h2>Vikram Rathore</h2>
+            <p class="bio-text">Known for fluid, organic lines that make cold bronze and marble feel supple and living.</p>
+            <a href="vikram.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/smiling-artist-posing-next-painting_23-2148817032.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Realism • Charcoal</span>
+            <h2>Anjali Verma</h2>
+            <p class="bio-text">Hyper-realistic portraiture focusing on the soulful details found in human expressions.</p>
+            <a href="anjali.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/senior-painter-sitting-front-canvas_23-2148817056.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Traditional • Tanjore</span>
+            <h2>Sanjay Tandekar</h2>
+            <p class="bio-text">A master of 24k gold leaf techniques, preserving ancient Indian heritage for modern collectors.</p>
+            <a href="sanjay.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/young-artist-working-studio-with-paintbrushes_23-2148817101.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Pop Art • Urban</span>
+            <h2>Rohan Das</h2>
+            <p class="bio-text">Combines urban energy with high-gallery aesthetics, utilizing vibrant spray and acrylic mixes.</p>
+            <a href="rohan.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/female-painter-working-studio_23-2148817124.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Mixed Media • Metal</span>
+            <h2>Priya Shah</h2>
+            <p class="bio-text">Creating 3D masterpieces that comment on the relationship between nature and the industrial age.</p>
+            <a href="priya.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/artist-holding-palette-brush_23-2148817145.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Surrealism • Myth</span>
+            <h2>Arjun Nair</h2>
+            <p class="bio-text">Reinterprets mythology through a dream-like lens, placing legendary figures in modern settings.</p>
+            <a href="arjun.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/creative-man-portrait_23-2148817168.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Impressionism • Oil</span>
+            <h2>Sunita Rao</h2>
+            <p class="bio-text">Captures the essence of light and movement in the vibrant chaos of Indian marketplaces.</p>
+            <a href="sunita.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/painter-working-studio_23-2148817192.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Calligraphy • Ink</span>
+            <h2>Farhan Sheikh</h2>
+            <p class="bio-text">Forms visual portraits using ancient scripts, where words create shadows and light.</p>
+            <a href="farhan.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/woman-painting-easel_23-2148817215.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Botanical • Sketch</span>
+            <h2>Kavita Iyer</h2>
+            <p class="bio-text">Scientific precision meets artistic beauty in oversized studies of rare Indian flora.</p>
+            <a href="kavita.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/man-painting-studio_23-2148817238.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Cubism • Mixed</span>
+            <h2>Deepak Gupta</h2>
+            <p class="bio-text">Deconstructs the urban landscape into sharp planes and multi-dimensional perspectives.</p>
+            <a href="deepak.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/young-painter-posing_23-2148817262.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Digital • Fusion</span>
+            <h2>Ishaan Malhotra</h2>
+            <p class="bio-text">Combines digital painting with physical oil glazes for a unique, high-tech glow.</p>
+            <a href="ishaan.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/woman-artist-studio_23-2148817285.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Tribal • Folk</span>
+            <h2>Lata Murmu</h2>
+            <p class="bio-text">Brings Warli and Madhubani traditions to large contemporary canvases with modern palettes.</p>
+            <a href="lata.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/senior-artist-studio_23-2148817308.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Fluid • Resin</span>
+            <h2>Rahul Varma</h2>
+            <p class="bio-text">Uses high-gloss resin to create "ocean-scapes" that look like frozen, moving water.</p>
+            <a href="rahul.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/artist-painting-easel_23-2148817332.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Pointillism • Ink</span>
+            <h2>Megha Joshi</h2>
+            <p class="bio-text">Builds vibrating landscapes dot-by-dot, creating shimmering images of the natural world.</p>
+            <a href="megha.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/man-painting-canvas_23-2148817355.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Cinematic • Charcoal</span>
+            <h2>Aditya Roy</h2>
+            <p class="bio-text">Focuses on heavy shadows and dramatic light in atmospheric, large-scale urban studies.</p>
+            <a href="aditya.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+    <div class="artist-card">
+        <div class="img-box"><img src="https://img.freepik.com/free-photo/woman-painter-studio_23-2148817378.jpg"></div>
+        <div class="bio-box">
+            <span class="tag">Pop Culture • Neon</span>
+            <h2>Sanya Kulkarni</h2>
+            <p class="bio-text">Bold, neon-colored portraits of cultural icons blending traditional motifs with pop aesthetics.</p>
+            <a href="sanya.html" class="view-btn">VIEW COLLECTION</a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

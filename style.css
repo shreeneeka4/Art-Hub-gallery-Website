@@ -1,0 +1,463 @@
+/* --- GLOBAL STYLES --- */
+html { scroll-behavior: smooth; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Georgia', serif; }
+
+/* --- HEADER & NAV (FIXED GALLERY HIDDEN) --- */
+header { 
+    background: white; 
+    padding: 25px 0 15px; 
+    position: sticky; 
+    top: 0; 
+    z-index: 2000; 
+    border-bottom: 1px solid #eee; 
+}
+.navbar-container { max-width: 1200px; margin: auto; padding: 0 20px; }
+.logo { font-size: 36px; font-weight: bold; margin-bottom: 20px; text-align: left; }
+
+.main-nav ul { display: flex; list-style: none; gap: 35px; margin: 0; }
+.main-nav a { text-decoration: none; color: #111; font-weight: bold; font-size: 14px; text-transform: uppercase; }
+
+/* --- HEADER SEARCH BOX FIX --- */
+.nav-row {
+    display: flex;
+    justify-content: flex-end; /* Aligns content to the right */
+    align-items: center;
+    width: 100%;
+}
+.main-nav {
+    margin-right: auto; /* Pushes the Nav to the left, Search to the right */
+    color: #111;
+}
+.search-box {
+    margin-left: 20px;
+    color: #111;
+}
+.search-box input {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    outline: none;
+    font-size: 14px;
+    color: #111;
+}
+/* DROPDOWN FIX: Ensures it stays hidden until hover */
+.dropdown { position: relative; }
+.dropdown-content { 
+    display: none; /* Keep it hidden */
+    position: absolute; 
+    background: white; 
+    min-width: 220px; 
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1); 
+    top: 100%; 
+    left: 0; 
+    z-index: 3000;
+}
+.dropdown-content a { padding: 12px 20px; display: block; text-transform: none; border-bottom: 1px solid #f9f9f9; }
+.dropdown:hover .dropdown-content { display: block !important; } /* Only show on hover */
+
+/* --- MAIN CAROUSEL CSS (FIXED) --- */
+
+/* 1. Set one consistent height for the whole container */
+#artCarousel, 
+.carousel {
+    height: 500px; /* Adjust this one number to change the height of the whole banner */
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: #f4f4f4; /* Light gray instead of dark if images fail */
+}
+
+/* 2. Force the inner wrapper to fill that height */
+.carousel-inner,
+.carousel-item {
+    height: 100% !important;
+}
+
+/* 3. Force the image to fill every pixel of that height */
+.carousel-item img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover; /* This stops the "dark color" gap by stretching image to fit */
+    object-position: center;
+}
+
+/* 4. Navigation & Dots */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 45px;
+    height: 45px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+    background-size: 50%;
+}
+
+.carousel-indicators li {
+    background-color: #2c366a;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+}
+/* --- MODERN AUTO-SLIDE CAROUSEL --- */
+
+#artCarousel {
+    height: 450px; /* Adjust this to your preferred height */
+    overflow: hidden;
+    background-color: #fff; /* Replaces dark color with clean white */
+}
+
+/* 1. Force images to fill the height and width */
+.carousel-inner, 
+.carousel-item {
+    height: 100%;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Prevents stretching and gaps */
+    object-position: center;
+}
+
+/* 2. THE SMOOTH EFFECT */
+/* This creates a high-end 'Gallery' feel with a slow, elegant slide */
+.carousel-item {
+    transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* 3. Hide Default Buttons */
+/* Since you want no buttons, we ensure they are hidden if Bootstrap tries to show them */
+.carousel-control-prev, 
+.carousel-control-next {
+    display: none !important;
+}
+.carousel-control-prev, .carousel-control-next {
+    z-index: 5;
+}
+/* --- EXPLORE CATEGORIES --- */
+.categories { padding: 60px 0; text-align: center; }
+.circle-grid { 
+    display: flex; 
+    justify-content: center; 
+    gap: 50px; 
+    max-width: 1200px; 
+    margin: 40px auto 0;
+    flex-wrap: nowrap; 
+}
+.circle-item { 
+    text-decoration: none; 
+    color: #111; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    width: 180px;
+}
+.circle-item img { 
+    width: 170px; 
+    height: 170px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    border: 1px solid #ddd; 
+    margin-bottom: 15px; 
+}
+.circle-item span { font-weight: bold; font-size: 16px; text-align: center; }
+
+/* --- FEATURED COLLECTIONS: COMPLETE STYLES --- */
+
+/* 1. Section Container & Spacing */
+.featured-section { 
+    padding: 80px 40px 40px; 
+    margin: 20px 0;
+}
+
+/* 2. Centered Title & Subtitle */
+.section-title {
+    text-align: center !important; /* Forces the H1 and P to the horizontal center */
+    margin-bottom: 50px;           /* Space between text and images */
+    width: 100%;
+}
+
+.section-title h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #111;
+}
+
+.section-title p {
+    color: #666;
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto; /* Centers the paragraph block itself */
+}
+
+/* 3. The Grid Layout */
+.featured-grid { 
+    display: flex; 
+    gap: 20px; 
+    height: 600px; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+
+/* Image Containers */
+.feat-large, .feat-stack, .feat-tall { 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.feat-large { flex: 2; } /* Left big image */
+.feat-stack { 
+    flex: 1; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 20px; 
+}
+.feat-small { flex: 1; position: relative; overflow: hidden; } /* Stacked middle images */
+.feat-tall { flex: 1; } /* Right tall image */
+
+/* 4. Image Formatting */
+.featured-grid img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    border-radius: 4px; 
+    display: block;
+}
+
+/* 5. Centered & Bold Labels */
+.featured-grid .label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100% !important;        /* Spans the full width of the image */
+    background: white; 
+    padding: 18px 0;               /* Balanced top/bottom padding */
+    text-align: center !important;  /* Forces text to the exact middle */
+    font-weight: 900 !important;    /* Maximum boldness as requested */
+    color: black;
+    border-top: 1px solid #eee;
+    z-index: 10;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* --- TRENDING SECTION: HEADER (MATCHES FEATURED) --- */
+.trending-section {
+    padding: 80px 40px 40px;
+}
+
+.trending-section .section-title {
+    text-align: center !important; /* Forces title and p to center */
+    margin-bottom: 50px;
+    width: 100%;
+}
+
+/* Removes the horizontal lines (<hr>) you added in HTML */
+.trending-section .section-title hr {
+    display: none !important; /* Completely hides the lines */
+}
+
+.trending-section .section-title span {
+    font-size: 36px;             /* Matches Featured font size */
+    font-weight: 900 !important; /* Maximum boldness */
+    color: #111;
+    display: block;              /* Puts it on its own line */
+    margin-bottom: 12px;
+}
+
+.trending-section .section-title p {
+    color: #666;
+    font-size: 16px;
+    margin: 0 auto;
+}
+
+/* --- ARTIST GRID & CARDS --- */
+.artist-grid { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 30px; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+
+.artist-card { 
+    position: relative; 
+    text-align: center; /* Centers artist name/title under image */
+}
+
+.artist-img-container { 
+    aspect-ratio: 1/1; 
+    overflow: hidden; 
+    background: #eee; 
+    margin-bottom: 15px;
+    border-radius: 4px; 
+}
+
+.artist-img-container img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+}
+
+/* ARTIST NAME & TITLE */
+.artist-card h3 {
+    font-size: 20px;
+    font-weight: 900 !important; /* Bold as requested */
+    color: #111;
+    margin-bottom: 5px;
+}
+
+.artist-card > p { /* Only targets the artist specialty (Figurative Artist, etc.) */
+    font-size: 14px;
+    color: #555;
+}
+
+/* --- FIX: HIDE POPUP DATA FROM MAIN VIEW --- */
+/* This stops the "About Kanchan" text from appearing below the image */
+.artist-popup { 
+    display: none; /* Keeps it hidden so descriptions don't double up */
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(255,255,255,0.98); 
+    padding: 20px; 
+    z-index: 5; 
+    border: none !important; /* No lines inside the popup */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Show the popup only when hovering over the card */
+.artist-card:hover .artist-popup { 
+    display: flex; 
+    opacity: 1;
+}
+
+.artist-popup h4 {
+    font-weight: 900;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.artist-popup p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #444;
+}
+
+/* --- WINTER TIME --- */
+.winter-carousel-section { padding: 20px 0 60px; background: #fdfdfd; }
+.winter-header { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto 20px; padding: 0 20px; }
+.nav-btn { background: #2c366a; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; }
+/* --- WINTER TIME IMAGE ADJUSTMENT --- */
+.winter-item img { 
+    width: auto;      /* Allows width to scale proportionally */
+    height: 250px;    /* Reduced from 350px */
+    object-fit: cover; 
+    border-radius: 8px; 
+    transition: transform 0.3s ease;
+}
+
+.winter-item img:hover {
+    transform: scale(1.05); /* Optional: slight zoom on hover for flair */
+}
+
+/* Ensure the track handles the new height well */
+.winter-track { 
+    display: flex; 
+    gap: 20px; 
+    overflow-x: auto; 
+    padding: 10px 40px; 
+    scrollbar-width: none; 
+}
+
+/* --- CURATED COLLECTIONS (FIXED SWAPPING) --- */
+.curated-section { padding: 80px 40px; max-width: 1250px; margin: auto; }
+.curated-nav-header { 
+    display: flex; 
+    justify-content: space-between; 
+    border-bottom: 2px solid #eee; 
+    padding-bottom: 10px; 
+    margin-bottom: 40px; 
+}
+/* --- CURATED LINKS STYLING --- */
+.curated-links a { 
+    margin-left: 20px; 
+    text-decoration: none; 
+    color: #000000; /* Default Black */
+    font-weight: bold; 
+    transition: color 0.3s ease; 
+}
+
+/* Red on Hover (Pointing) */
+.curated-links a:hover { 
+    color: #FF0000 !important; 
+}
+
+/* Red when Clicked (Targeted) */
+/* This matches the link to the section currently being displayed */
+.curated-links a[href="#set-drawings"]:focus,
+.curated-links a[href="#set-sculpt"]:focus,
+.curated-links a[href="#set-trad"]:focus,
+.curated-links a[href="#set-paintings"]:focus {
+    color: #FF0000;
+}
+
+/* Specific styling for the Paintings link on the right */
+.highlight-right { 
+    margin-left: 60px !important; /* The requested gap */
+    color: #000000 !important; /* Overriding your previous gold color to Black */
+}
+/* SWAPPING: Using Grid Stack */
+.curated-container { 
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+}
+
+.curated-grid { 
+    grid-area: 1 / 1; /* All grids occupy the exact same cell */
+    display: none; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 25px; 
+    background: white;
+}
+
+/* Default state: Show paintings only */
+#set-paintings { display: grid; }
+
+/* Show targeted grid and hide others */
+.curated-grid:target { 
+    display: grid !important; 
+    z-index: 10; 
+}
+
+/* Hide paintings when any other set is targeted */
+#set-drawings:target ~ #set-paintings,
+#set-sculpt:target ~ #set-paintings,
+#set-trad:target ~ #set-paintings { 
+    display: none !important; 
+}
+
+.curated-item { padding: 10px; text-align: center; border: 1px solid #f0f0f0; }
+.curated-item img { width: 100%; height: 240px; object-fit: cover; }
+.curated-item p { margin-top: 10px; font-weight: bold; font-size: 14px; }
+
+/* FOOTER */
+.main-footer { background-color: #2c366a; color: white; padding: 60px 0 20px 0; margin-top: 100px; }
+.footer-container { max-width: 1200px; margin: auto; display: flex; justify-content: space-between; flex-wrap: wrap; padding: 0 20px; }
+.footer-links { display: flex; gap: 40px; }
+.link-col a { display: block; color: #cbd3ff; text-decoration: none; font-size: 13px; margin-bottom: 8px; }
+.footer-contact p { font-size: 13px; margin-top: 10px; color: #cbd3ff; }
+.sub-box { display: flex; border-bottom: 1px solid white; padding-bottom: 5px; margin-top: 15px; }
+.sub-box input { background: transparent; border: none; color: white; outline: none; font-size: 12px; width: 150px; }
+.sub-box button { background: white; color: #2c366a; border: none; padding: 5px 15px; font-weight: bold; cursor: pointer; }
+.footer-bottom { text-align: center; border-top: 1px solid #3d4985; margin-top: 40px; padding-top: 20px; font-size: 11px; color: #999; }
